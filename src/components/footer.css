@@ -1,0 +1,11 @@
+.footer-display {
+  display: flex;
+  justify-content: space-between; /* separa los textos */
+  align-items: center;
+  width: 100%;
+  padding: 10px 20px;
+}
+
+.footer-display p {
+  margin: 0;
+}
